@@ -9,6 +9,8 @@ include <behaviors.dtsi>
 //#include <behaviors/mouse_keys.dtsi>
 //#include <input/processors.dtsi>
 
+//#include <dt-bindings/zmk/pointing.h>
+
 
 #define THUMB_LEFT  0
 #define THUMB_RIGHT 1
@@ -21,7 +23,6 @@ include <behaviors.dtsi>
 // Mouse speed changed
 #define ZMK_POINTING_DEFAULT_MOVE_VAL 550  // default: 600
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 9    // default: 10
-#include <dt-bindings/zmk/pointing.h>
 
 / {
     keymap {
