@@ -105,18 +105,18 @@
 	// In thumb scrolling the Middle+Right and Middle+Left buttons are used for backward/worward navigation in the browser.
 /* 4 */ THUMB_LEFT_SCROLL  {bindings = <                	
 				/* Trackball */ 
-			&kp K_FORWARD         	&trans
+			&mkp MB5 /*forward*/         	&trans
 		&trans					&trans
-		&kp K_BACK				&trans
+		&mkp MB4 /*back*/				&trans
 	                   /* Inner Buttons  */
 		&trans &trans &trans
                      /* Handiness         Orientation */
 			&trans 			&trans
 		>;};
 /* 5 */ THUMB_RIGHT_SCROLL {bindings = <				/* Trackball */ 
-			&trans			&kp K_FORWARD
+			&trans			&mkp MB5 /*forward*/
 		&trans					&trans
-		&trans				&kp K_BACK
+		&trans				&mkp MB4 /*back*/
 	                   /* Inner Buttons  */
 		&trans &trans &trans
                      /* Handiness         Orientation */
