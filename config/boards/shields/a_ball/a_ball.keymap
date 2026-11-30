@@ -1,4 +1,4 @@
-#include <behaviors.dtsi>
+include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
 //#include <dt-bindings/zmk/mouse.h>
@@ -18,9 +18,9 @@
 #define THUMB_RIGHT_SCROLL 5
 #define FINGERS_SCROLL 6
 
-// Mouse speed increased
-//#define ZMK_POINTING_DEFAULT_MOVE_VAL 1000  // default: 600
-//#define ZMK_POINTING_DEFAULT_SCRL_VAL 15    // default: 10
+// Mouse speed changed
+#define ZMK_POINTING_DEFAULT_MOVE_VAL 550  // default: 600
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 9    // default: 10
 #include <dt-bindings/zmk/pointing.h>
 
 / {
