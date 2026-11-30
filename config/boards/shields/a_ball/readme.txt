@@ -56,3 +56,6 @@ Yesterday I implemented basic operations in the firmware: the ball navigation, b
 To do: BT controls, ZMK.Studio support, and separately - add the dongle.
 
 
+20261130 1143
+
+Added the backward/forward navigation combos (which was introduced and K9+B3 dongle version and which I got accustomed to).
